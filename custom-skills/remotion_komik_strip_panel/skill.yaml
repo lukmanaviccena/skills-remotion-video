@@ -1,0 +1,5 @@
+name: "remotion_komik_strip_panel"
+title: "Remotion Komik Strip Panel"
+description: "Membuat video komik strip empat panel dengan transisi panel dan balon dialog memakai Remotion. Karakter utamanya Piko Panel."
+category: "Video dan konten"
+include_in_prompt: false

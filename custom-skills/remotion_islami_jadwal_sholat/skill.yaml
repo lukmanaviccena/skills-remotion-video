@@ -1,0 +1,5 @@
+name: "remotion_islami_jadwal_sholat"
+title: "Remotion Islami Pengingat Sholat"
+description: "Membuat video pengingat jadwal sholat dan hitung mundur adzan untuk kota tertentu memakai Remotion. Karakter utamanya Wira Penjaga Menara."
+category: "Video dan konten"
+include_in_prompt: false
