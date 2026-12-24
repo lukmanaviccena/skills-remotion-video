@@ -1,22 +1,17 @@
-# 50 Skill Video Remotion
+# Remotion Video untuk Muse
 
-50 skill video Muse (`skill.yaml` + `SKILL.md`) untuk membuat video Remotion: Islami, edukasi, komik, komedi, bisnis, dan lain-lain. Tiap skill berisi brief kreatif: karakter utama beserta ciri khas, struktur scene, kebutuhan aset, simulasi cerita siluet, arah animasi, dan props awal.
+Satu skill, [50 preset](custom-skills/remotion_video/catalog.md). Masing-masing kategori berisi sepuluh preset: Islami, edukasi, komik, komedi, serta kreatif dan bisnis. Paket berisi panduan produksi dan contoh props, bukan komponen React, video atau aset karakter siap pakai.
 
-Semua skill memakai `include_in_prompt: false`, jadi hanya dimuat saat dicari lewat `muse.skill_search`.
+## Instalasi
 
-## Lisensi
+Salin seluruh folder `remotion_video` dari `custom-skills/` ke `~/workspace/custom-skills/`. Cari `remotion_video` lewat `muse.skill_search`. Skill dimuat saat dicari. ID lama adalah kunci katalog, bukan nama skill terpasang. Instalasi baru tidak menghapus 50 folder versi lama. Tinjau modifikasi lokal sebelum mengarsipkannya di luar folder discovery.
 
-Paket ini **gratis** dan bukan karya saya. Dilarang menjual ulang, dan `WAJIBBACA.md` wajib disertakan apa adanya saat dibagikan ulang. Baca [WAJIBBACA.md](WAJIBBACA.md) sebelum memakai atau membagikan.
+## Contoh
 
-## Isi
+> Pakai remotion_video, preset remotion_edukasi_sains_eksperimen. Buat storyboard vertikal 45 detik tentang embun pada gelas dingin. Sertakan props dan daftar aset. Jangan render dulu.
 
-- `custom-skills/<nama>/` — 50 skill, masing-masing `SKILL.md` dan `skill.yaml`.
-- `your_files/50-skill-video-remotion.md` — katalog seluruh skill.
-- `your_files/daftar-karakter-dan-aset-50-skill-remotion.csv` — 50 karakter beserta aset yang dibutuhkan.
-- `WAJIBBACA.md` — kebijakan gratis dan cara pakai.
+Mulai dari [SKILL.md](custom-skills/remotion_video/SKILL.md). Periksa paket dengan `python check.py`. Katalog dan CSV asli di `your_files/` adalah referensi versi lama. Profil produksi mengikuti panduan skill aktif.
 
-## Pasang di Muse
+## Ketentuan
 
-Salin folder skill yang dipakai ke `~/workspace/custom-skills/<nama>/` (`SKILL.md` dan `skill.yaml` langsung di dalamnya), lalu cari lewat `muse.skill_search`.
-
-Skill ini adalah brief, bukan pipeline produksi. Render, browser, transkripsi, dan loudness mengikuti skill produksi yang sudah terpasang.
+Adaptasi paket pihak lain. Gratis, dilarang dijual ulang. Baca dan sertakan [WAJIBBACA.md](WAJIBBACA.md) apa adanya saat membagikan ulang. Periksa izin aset secara terpisah.
