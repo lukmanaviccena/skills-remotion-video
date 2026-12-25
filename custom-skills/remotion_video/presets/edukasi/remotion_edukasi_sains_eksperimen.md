@@ -56,6 +56,13 @@
 
 - Pakai arah audio berikut. Narasi antusias dan bunyi gelembung.
 
+## Pemeriksaan demonstrasi
+
+- Tentukan variabel yang berubah dan yang tetap. Gunakan tanda pengenal pada objek. Periksa momen sebelum, saat dan sesudah kontak dengan alat.
+- Contoh telur: gelas A air biasa tetap di kiri, B air garam di kanan. Ikuti satu telur bertanda saat dipindahkan dengan sendok. Jangan menggandakan telur untuk membuat transisi.
+- Bandingkan massa kedua cairan pada volume yang sama. Gambarkan panah gaya apung air garam lebih panjang untuk volume tercelup yang sama. Saat telur mengapung diam tanpa sentuhan, gaya apung sama dengan berat. Saat bertumpu di dasar, ada juga gaya dari dasar gelas. Jangan menampilkan hasil pengukuran fiktif.
+- Tampilkan pendampingan dan keselamatan dari safetyNote sebelum praktik dan saat penutup. Pilih alat yang relevan agar tetap terbaca.
+
 ## Input props
 
 ```json

@@ -102,6 +102,7 @@ Ganti {karakter} dengan nama pemandu dari preset. Beri setiap adegan satu fokus 
 
 - Tulis naskah pendek per scene sebelum membuat komponen, lalu samakan durasi scene dengan panjang bacaan atau dialog.
 
-- Tampilkan subtitle atau teks kunci yang sinkron dengan suara. Sorot kata yang sedang diucapkan bila data timing tersedia.
+- Cocokkan kata dengan rekaman final. Simpan transkrip mentah dan koreksi secara terpisah. Jangan menambahkan istilah yang tidak diucapkan ke subtitle atau membuat waktu kata dari perkiraan. Gunakan label diagram terpisah untuk istilah penjelas. Sorot hanya kata yang waktunya diketahui. Batasi dua baris dan sisakan ruang untuk wajah, label dan objek utama.
+- Validasi cue SRT: awal tidak negatif, akhir setelah awal, tanpa tumpang tindih dan tidak melewati video. Tinjau kata pertama dan terakhir, jeda serta setiap perpindahan adegan pada hasil encode.
 
 - Turunkan volume musik latar saat narasi atau dialog terdengar dan periksa tidak ada suara yang terpotong di awal atau akhir scene.

@@ -12,6 +12,10 @@ Salin seluruh folder `remotion_video` dari `custom-skills/` ke `~/workspace/cust
 
 Mulai dari [SKILL.md](custom-skills/remotion_video/SKILL.md). Periksa paket dengan `python check.py`. Katalog dan CSV asli di `your_files/` adalah referensi versi lama. Profil produksi mengikuti panduan skill aktif.
 
+## Pemeriksaan lokal
+
+Dari root repo, jalankan `python -B custom-skills/remotion_video/preflight.py remotion_edukasi_sains_eksperimen props.json` dengan props isi buatanmu. Helper Python standar memeriksa field terhadap preset terpilih dan dapat mencantumkan frame sebelum serta sesudah batas adegan. Batas dihitung dari timeline project, bukan dideteksi dari MP4.
+
 ## Ketentuan
 
 Adaptasi paket pihak lain. Gratis, dilarang dijual ulang. Baca dan sertakan [WAJIBBACA.md](WAJIBBACA.md) apa adanya saat membagikan ulang. Periksa izin aset secara terpisah.

@@ -14,6 +14,18 @@ Gunakan untuk brief kreatif, karakter, storyboard dan proyek Remotion. Satu skil
 - Pilih kompleksitas bersama pengguna. Ringan: teks, bentuk SVG dan satu aksi per adegan. Standar: rig karakter, ekspresi dan parallax. Kompleks: beberapa pemeran dan simulasi berlapis. Pertahankan gerak yang menjelaskan cerita pada semua profil. Untuk profil kompleks, uji bagian terberat 2–3 detik sebelum render penuh. Bila RAM tidak cukup, tunda atau tawarkan penyederhanaan, jangan turunkan profil diam-diam.
 - Profil referensi 1080p30 bukan setelan wajib. Catat resolusi dan fps produksi aktual di project. Ketentuan teknis di bawah mengungguli angka contoh pada preset.
 
+## Validasi sebelum render
+
+Dari project setelah memuat production.env, ganti ID dan path sesuai brief. Pisahkan props isi dari pengaturan runtime dan animasi.
+
+```bash
+K="$HOME/workspace/custom-skills/remotion_video"
+"$P/python-venv/bin/python" -B "$K/preflight.py" remotion_edukasi_sains_eksperimen props.json
+```
+
+- Setelah durasi VO terkunci, hitung total frame dan waktu masuk adegan dari timestamp aktual. Contoh: tambahkan --frames 1524 --cuts 240 600 1032 untuk 63,5 detik pada 24 fps dengan batas contoh 10, 25 dan 43 detik. reviewFrames berisi indeks berbasis nol untuk diperiksa. Akhir eksklusif. Jangan menyalin batas contoh ke rekaman lain. Helper memeriksa struktur props dan urutan batas, bukan isi atau hasil visual.
+- Cek tipe dan kompilasi di project. Jika muncul “Assignment to constant variable”, periksa lokasi penugasan. Utamakan nilai turunan dari frame tanpa state lintas frame. Ulangi still yang gagal, jangan mengubah CORE.
+
 ## Produksi
 
 - Simpan ID preset, naskah, props JSON, aset berizin dan storyboard di project pengguna. Isi nilai contoh dengan data terverifikasi. Jangan menebak kutipan, testimoni, tanggal, sumber berita atau angka. Tandai simulasi. Bedakan aset yang sudah tersedia dari daftar kebutuhan.
@@ -21,4 +33,6 @@ Gunakan untuk brief kreatif, karakter, storyboard dan proyek Remotion. Satu skil
 - Gunakan rekaman yang diizinkan. Jangan menganggap musik, lirik atau efek sudah disertakan. Sinkronkan dengan rekaman final dan hormati jeda. Jika bahan penting belum tersedia, minta bahannya sebelum menjanjikan render.
 - Untuk render, cari video_production dan adapter Remotion lewat muse.skill_search. Gunakan CORE terpasang, satu worker CPU, 24 fps, 1280×720 atau 720×1280 sesuai rasio. Full HD hanya bila diminta dan kapasitas memadai, maksimal 30 fps. Jangan menginstal ulang runtime. Adaptasi komposisi sesuai props dan adegan, bukan sekadar mengganti judul template lama.
 - Untuk tutorial yang sesuai, gunakan motion_graphics_explainer mode remotion atau vertical. Jangan memaksakan template tutorial pada komik atau cerita. Ikuti kontrak project dan QA skill produksi yang dipakai.
+- Untuk CLI Remotion gunakan --concurrency=1 saat render video, bukan pada still. Jalankan still berurutan. Periksa siluet rambut, detail wajah dan tebal garis pada ukuran ponsel. Periksa still tiap pose utama dan uji cuplikan 2–3 detik yang melintasi aksi tersulit. Still tidak membuktikan kontinuitas gerak. Gunakan ulang bundle lokal bila tersedia dan kode, props, timing serta aset belum berubah.
+- Catat sumber VO, jumlah kata mentah dan terkoreksi, cue SRT, waktu still, cuplikan, render, QA, frame, FPS dan memori. Bedakan kesalahan preset, kode project dan runtime.
 - Periksa preview awal, tengah, transisi dan akhir. Cocokkan urutan adegan, caption, audio, keterbacaan dan hak distribusi. Periksa MP4 H.264 dengan FFprobe dan decode penuh. Serahkan hanya output yang diminta, sebutkan preset dan hal yang belum teruji. Jangan mengklaim render selesai jika hanya ada brief.
